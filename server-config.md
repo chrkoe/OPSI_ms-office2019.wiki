@@ -43,6 +43,8 @@ Eigenschaften des Ordners:
       * Guests -> Allow Read
       * Administrator -> Allow Full Control
 
+**ACHTUNG: Diese Einstellungen wurden von Microsoft aus gutem Grunde deaktiviert. Bitte auf eigene Gefahr nutzen!**
+
 ## Setupfiles
 
 ### Ordnerstruktur
